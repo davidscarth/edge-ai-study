@@ -1,5 +1,5 @@
 /* SPDX-License-Identifier: MIT
- * vk_autotune v2 — VideoCore VII (V3D 7.1) LLM kernel harness runner
+ * Copyright (c) 2025 davidscarth
  */
 
 #include <vulkan/vulkan.h>
